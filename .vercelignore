@@ -1,0 +1,11 @@
+*.py
+*.keras
+*.h5
+__pycache__/
+.venv/
+dataset/
+data/
+data.zip
+saved_model_infer/
+saved_model_tmp/
+.git/

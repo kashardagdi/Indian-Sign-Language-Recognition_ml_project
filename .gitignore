@@ -1,0 +1,49 @@
+# ── Data (too large for GitHub — hosted on Google Drive) ──
+data/
+
+# ── Virtual environment ──
+.venv/
+venv/
+env/
+.env
+
+# ── Python cache ──
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ── OS files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ──
+.vscode/
+.idea/
+
+# ── Training logs ──
+*.log
+
+# ── Model files (large) ──
+*.h5
+*.hdf5
+*.pb
+*.tflite
+
+# ── Frontend build artifacts ──
+frontend/node_modules/
+frontend/dist/
+
+# ── Gemini agent files ──
+.gemini/
+
+# ── Compressed Archives ──
+*.zip
+.vercel
+.env*.local

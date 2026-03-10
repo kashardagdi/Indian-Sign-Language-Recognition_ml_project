@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3B82F6;
+  --color-primary-hover: #2563EB;
+  --color-accent: #22C55E;
+  --color-dark: #0F172A;
+  --color-light: #F8FAFC;
+  
+  --font-sans: "Inter", "Poppins", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-light text-dark font-sans leading-relaxed m-0 p-0 overflow-x-hidden;
+  }
+}
