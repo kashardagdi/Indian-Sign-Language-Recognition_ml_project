@@ -29,15 +29,27 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### 2. Run the App
+### 2. Live Web App 🌐
+
+The app is fully deployed and runs **100% in your browser**! No backend needed.
+
+👉 **[Launch ISL Translator](https://isl-translator-frontend.vercel.app/)** 
+
+*(Just allow webcam access and start signing!)*
+
+### 3. Run Locally (Development)
+
+If you want to edit the React frontend:
 
 ```bash
-python app.py
+cd frontend
+npm install
+npm run dev
 ```
 
-Open **http://127.0.0.1:5000** in your browser.
+Open **http://localhost:5173** in your browser.
 
-> The trained model (`isl_landmarks_model.keras`) is included — **no training needed** to run the app!
+> The trained model (`tfjs_model/weights.bin`) is included inside the `frontend/public` directory. **No Python or server needed** to run the app!
 
 ---
 
